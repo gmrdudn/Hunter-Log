@@ -2,7 +2,7 @@
 
 몬스터 헌터 시리즈의 팬이 만든 **비공식 텍스트 헌팅 RPG**입니다. 브라우저에서 바로 플레이할 수 있습니다.
 
-▶ **플레이: https://gmrdudn.github.io/hunter-log/**
+▶ **플레이: https://gmrdudn.github.io/Hunter-Log/**
 
 - 탐사·채집·조합, 몬스터별 패턴과 예고, 장비 제작·강화, 식당, 퀘스트, 헌터 도감
 - 한국어 · English · 日本語 지원
