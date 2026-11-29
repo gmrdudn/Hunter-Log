@@ -21,7 +21,7 @@
 
 ### 의견 보내기
 
-버그 제보와 제안은 [Issues](https://github.com/gmrdudn/Hunter-Log/issues)에 남겨 주세요. 게임 메뉴의 "의견 보내기"를 누르면 게임 버전과 브라우저 정보가 자동으로 적힌 글쓰기 화면이 열립니다.
+버그 제보와 제안은 [Issues](https://github.com/gmrdudn/Hunter-Log/issues)에 남겨 주세요. 게임 메뉴의 "의견 보내기"를 누르면 게임 버전과 브라우저 정보가 자동으로 적힌 글쓰기 화면이 열립니다. 일방적인 비난이나 욕설은 삼가 주세요. 서로 존중하는 의견일수록 더 빠르게 살펴보고 반영할 수 있습니다.
 
 ### 고지
 
@@ -50,7 +50,7 @@ An **unofficial text-based hunting RPG** made by a fan of the Monster Hunter ser
 
 ### Feedback
 
-Please report bugs and suggestions in [Issues](https://github.com/gmrdudn/Hunter-Log/issues). The "Send Feedback" button in the game menu opens a new post with your game version and browser details filled in.
+Please report bugs and suggestions in [Issues](https://github.com/gmrdudn/Hunter-Log/issues). The "Send Feedback" button in the game menu opens a new post with your game version and browser details filled in. Please avoid one-sided attacks or abusive language. Respectful feedback is easier to review and act on quickly.
 
 ### Notice
 
