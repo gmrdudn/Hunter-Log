@@ -1,19 +1,55 @@
 # 헌터 로그 (Hunter Log)
 
-몬스터 헌터 시리즈의 팬이 만든 **비공식 텍스트 헌팅 RPG**입니다. 브라우저에서 바로 플레이할 수 있습니다.
+[한국어](#한국어) · [English](#english)
 
-▶ **플레이: https://gmrdudn.github.io/Hunter-Log/**
+▶ **플레이 / Play: https://gmrdudn.github.io/Hunter-Log/**
 
-- 탐사·채집·조합, 몬스터별 패턴과 예고, 장비 제작·강화, 식당, 퀘스트, 헌터 도감
-- 한국어 · English · 日本語 지원
-- 진행 상황은 브라우저에 자동 저장됩니다 (저장 데이터 화면에서 복사·불러오기 가능)
+---
 
-## 고지
+## 한국어
+
+몬스터 헌터 시리즈의 팬이 만든 **비공식 텍스트 헌팅 RPG**입니다. 설치 없이 브라우저에서 바로 플레이할 수 있습니다.
+
+### 주요 내용
+
+- 지역 탐사·채집·조합으로 포션과 도구를 직접 마련
+- 몬스터마다 다른 공격 패턴과 예고 문구, 분노·약화 상태
+- 대검·한손검·활·랜스 4가지 무기, 몬스터 소재로 장비 제작·강화
+- 식당(음식별 효과), 퀘스트, 헌터 도감, 헌터 노트, 칭호
+- 한국어 · English · 日本語 지원, 라이트/다크 테마
+- 진행 상황은 브라우저에 자동 저장됩니다. "저장 데이터" 화면에서 복사해 다른 기기로 옮길 수 있습니다.
+
+### 고지
 
 이 게임은 몬스터 헌터 시리즈의 팬이 만든 비공식 2차 창작 게임입니다. 캡콤(CAPCOM)과 관계가 없으며, 캡콤의 승인이나 후원을 받지 않았습니다. 몬스터 헌터와 몬스터 이름 등의 권리는 캡콤에 있습니다. 무료로만 배포합니다.
 
 게임 안의 아이콘과 지역 그림은 모두 직접 만든 오리지널 그래픽이며, 원작 게임의 이미지나 데이터를 사용하지 않았습니다.
 
+### 저작권과 재배포
+
+이 저장소의 코드, 문장, 그래픽 중 직접 만든 부분의 저작권은 제작자(gmrdudn)에게 있습니다. 별도 라이선스를 부여하지 않으므로, 허락 없이 복제·재배포하거나 수정해 공개할 수 없습니다. 원본은 위 플레이 주소 한 곳뿐입니다.
+
 ---
 
-An unofficial, free fan-made text RPG inspired by the Monster Hunter series. Not affiliated with, endorsed by or sponsored by CAPCOM. Monster Hunter and related names belong to CAPCOM.
+## English
+
+An **unofficial text-based hunting RPG** made by a fan of the Monster Hunter series. Play it right in your browser, no installation needed.
+
+### Features
+
+- Explore regions, gather materials and craft your own potions and tools
+- Every monster has its own attack patterns, warning tells, rage and weakened phases
+- Four weapon types (Great Sword, Sword & Shield, Bow, Lance); forge and upgrade gear from monster materials
+- Canteen meals with different effects, quests, Hunter's Log, Hunter Notes and titles
+- Korean · English · Japanese, light and dark themes
+- Progress is saved automatically in your browser. Use the "Save Data" screen to copy it to another device.
+
+### Notice
+
+This is an unofficial fan-made game created by a fan of the Monster Hunter series. It is not affiliated with, endorsed by or sponsored by CAPCOM. Monster Hunter and related names, including monster names, belong to CAPCOM. Distributed free of charge only.
+
+All icons and region artwork in the game are original graphics made for this project. No images or data from the original games are used.
+
+### Copyright and redistribution
+
+Copyright in the original parts of this repository (code, text and graphics) belongs to the author (gmrdudn). No license is granted, so you may not copy, redistribute, or publish modified versions without permission. The only official version is the play link above.
