@@ -4,6 +4,19 @@
 
 ▶ **플레이 / Play: https://gmrdudn.github.io/Hunter-Log/**
 
+<table>
+<tr>
+<td><img src="screenshots/5-fight.png" width="200" alt="Fight: read the tell and dodge"></td>
+<td><img src="screenshots/4-encounter.png" width="200" alt="Encounter screen"></td>
+<td><img src="screenshots/3-explore.png" width="200" alt="Exploring a region"></td>
+</tr>
+<tr>
+<td><img src="screenshots/2-town.png" width="200" alt="Town and regions"></td>
+<td><img src="screenshots/6-canteen.png" width="200" alt="Canteen meals"></td>
+<td><img src="screenshots/1-title.png" width="200" alt="Title screen"></td>
+</tr>
+</table>
+
 ---
 
 ## 한국어
