@@ -57,7 +57,7 @@ An **unofficial text-based hunting RPG** made by a fan of the Monster Hunter ser
 - Explore regions, gather materials and craft your own potions and tools
 - Every monster has its own attack patterns, warning tells, rage and weakened phases
 - Four weapon types (Great Sword, Sword & Shield, Bow, Lance); forge and upgrade gear from monster materials
-- Canteen meals with different effects, quests, Hunter's Log, Hunter Notes and titles
+- Canteen meals with different effects, quests, Hunter Codex, Hunter Notes and titles
 - Korean · English · Japanese, light and dark themes
 - Progress is saved automatically in your browser. Use the "Save Data" screen to copy it to another device.
 
