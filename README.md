@@ -27,11 +27,11 @@
 
 이 게임은 몬스터 헌터 시리즈의 팬이 만든 비공식 2차 창작 게임입니다. 캡콤(CAPCOM)과 관계가 없으며, 캡콤의 승인이나 후원을 받지 않았습니다. 몬스터 헌터와 몬스터 이름 등의 권리는 캡콤에 있습니다. 무료로만 배포합니다.
 
-게임 안의 아이콘과 지역 그림은 모두 직접 만든 오리지널 그래픽이며, 원작 게임의 이미지나 데이터를 사용하지 않았습니다.
+게임 안의 아이콘과 지역 그림은 모두 이 게임을 위해 새로 만든 오리지널 그래픽(AI 도움을 받아 코드로 그린 간단한 벡터 그래픽)이며, 원작 게임의 이미지나 데이터는 사용하지 않았습니다.
 
 ### 저작권과 재배포
 
-이 저장소의 코드, 문장, 그래픽 중 직접 만든 부분의 저작권은 제작자(gmrdudn)에게 있습니다. 별도 라이선스를 부여하지 않으므로, 허락 없이 복제·재배포하거나 수정해 공개할 수 없습니다. 원본은 위 플레이 주소 한 곳뿐입니다.
+이 저장소의 코드, 문장, 그래픽 중 이 프로젝트에서 새로 만든 부분의 저작권은 제작자(gmrdudn)에게 있습니다. 별도 라이선스를 부여하지 않으므로, 허락 없이 복제·재배포하거나 수정해 공개할 수 없습니다. 원본은 위 플레이 주소 한 곳뿐입니다.
 
 ---
 
@@ -56,7 +56,7 @@ Please report bugs and suggestions in [Issues](https://github.com/gmrdudn/Hunter
 
 This is an unofficial fan-made game created by a fan of the Monster Hunter series. It is not affiliated with, endorsed by or sponsored by CAPCOM. Monster Hunter and related names, including monster names, belong to CAPCOM. Distributed free of charge only.
 
-All icons and region artwork in the game are original graphics made for this project. No images or data from the original games are used.
+All icons and region artwork in the game are original graphics made for this project (simple vector graphics drawn in code with AI assistance). No images or data from the original games are used.
 
 ### Copyright and redistribution
 
