@@ -19,6 +19,10 @@
 - 한국어 · English · 日本語 지원, 라이트/다크 테마
 - 진행 상황은 브라우저에 자동 저장됩니다. "저장 데이터" 화면에서 복사해 다른 기기로 옮길 수 있습니다.
 
+### 의견 보내기
+
+버그 제보와 제안은 [Issues](https://github.com/gmrdudn/Hunter-Log/issues)에 남겨 주세요. 게임 메뉴의 "의견 보내기"를 누르면 게임 버전과 브라우저 정보가 자동으로 적힌 글쓰기 화면이 열립니다.
+
 ### 고지
 
 이 게임은 몬스터 헌터 시리즈의 팬이 만든 비공식 2차 창작 게임입니다. 캡콤(CAPCOM)과 관계가 없으며, 캡콤의 승인이나 후원을 받지 않았습니다. 몬스터 헌터와 몬스터 이름 등의 권리는 캡콤에 있습니다. 무료로만 배포합니다.
@@ -43,6 +47,10 @@ An **unofficial text-based hunting RPG** made by a fan of the Monster Hunter ser
 - Canteen meals with different effects, quests, Hunter's Log, Hunter Notes and titles
 - Korean · English · Japanese, light and dark themes
 - Progress is saved automatically in your browser. Use the "Save Data" screen to copy it to another device.
+
+### Feedback
+
+Please report bugs and suggestions in [Issues](https://github.com/gmrdudn/Hunter-Log/issues). The "Send Feedback" button in the game menu opens a new post with your game version and browser details filled in.
 
 ### Notice
 
