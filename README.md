@@ -32,6 +32,13 @@
 - 한국어 · English · 日本語 지원, 라이트/다크 테마
 - 진행 상황은 브라우저에 자동 저장됩니다. "저장 데이터" 화면에서 복사해 다른 기기로 옮길 수 있습니다.
 
+### 앱으로 설치하기
+
+- **안드로이드 (크롬):** 플레이 주소를 열고 오른쪽 위 ⋮ 메뉴 → "앱 설치" 또는 "홈 화면에 추가"
+- **아이폰 (사파리):** 공유 버튼 → "홈 화면에 추가"
+
+설치하면 홈 화면 아이콘으로 전체 화면 실행되고, 인터넷이 없어도 마지막으로 받은 버전으로 플레이할 수 있습니다. 업데이트는 자동으로 받아집니다. 아이폰은 홈 화면 앱과 사파리의 저장 데이터가 따로라서, 사파리에서 하던 진행을 옮기려면 "저장 데이터" 화면에서 복사해 붙여 넣으세요.
+
 ### 의견 보내기
 
 버그 제보와 제안은 [Issues](https://github.com/gmrdudn/Hunter-Log/issues)에 남겨 주세요. 게임 메뉴의 "의견 보내기"를 누르면 게임 버전과 브라우저 정보가 자동으로 적힌 글쓰기 화면이 열립니다. 일방적인 비난이나 욕설은 삼가 주세요. 서로 존중하는 의견일수록 더 빠르게 살펴보고 반영할 수 있습니다.
@@ -60,6 +67,13 @@ An **unofficial text-based hunting RPG** made by a fan of the Monster Hunter ser
 - Canteen meals with different effects, quests, Hunter Codex, Hunter Notes and titles
 - Korean · English · Japanese, light and dark themes
 - Progress is saved automatically in your browser. Use the "Save Data" screen to copy it to another device.
+
+### Install as an app
+
+- **Android (Chrome):** open the play link, then ⋮ menu → "Install app" or "Add to Home screen"
+- **iPhone (Safari):** Share button → "Add to Home Screen"
+
+It then opens full screen from your home screen, works offline with the last version you loaded, and updates automatically. On iPhone, the home screen app keeps its own save separate from Safari. To bring your Safari progress over, copy it from the "Save Data" screen and paste it in.
 
 ### Feedback
 
